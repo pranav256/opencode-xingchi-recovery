@@ -1,0 +1,27 @@
+{
+  "name": "opencode-xingchi-recovery",
+  "version": "1.0.0",
+  "description": "OpenCode plugin for XingchiAPI: turn-99 auto-compaction, encrypted-history recovery, and bounded transient retries scoped strictly to xingchiapi.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "xingchiapi",
+    "compaction",
+    "ai-coding-agent"
+  ],
+  "author": "Pranav PK (@pranav256)",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode/plugin": "^2.4.6"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
