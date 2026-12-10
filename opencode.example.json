@@ -1,0 +1,34 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "xingchiapi/gpt-6.1-sol",
+  "providers": {
+    "xingchiapi": {
+      "name": "Xingchi API",
+      "package": "@opencode/ai/providers/openai-compatible/responses",
+      "settings": {
+        "baseURL": "https://api.xingchiapi.com/v1",
+        "apiKey": "{file:secrets/xingchiapi.key}"
+      },
+      "models": {
+        "gpt-6.1-sol": {
+          "modelID": "gpt-6.1-sol",
+          "name": "GPT-6.1 Sol",
+          "limit": {
+            "context": 1000000,
+            "output": 8192
+          },
+          "capabilities": {
+            "reasoning": {
+              "supported": true,
+              "toggle": true,
+              "effort": ["low", "medium", "high", "max"]
+            }
+          }
+        }
+      }
+    }
+  },
+  "plugins": [
+    "file:///PATH/TO/opencode-xingchi-recovery"
+  ]
+}
